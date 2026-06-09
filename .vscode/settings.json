@@ -1,0 +1,6 @@
+{
+  // Vaqtinchalik: faqat shu loyihada AI suggestion o'chirilgan
+  "editor.inlineSuggest.enabled": false,
+  "cursor.completions.enabled": false,
+  "cursor.tabCompletion": "off"
+}
