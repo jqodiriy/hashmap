@@ -1,0 +1,11 @@
+{
+  "editor.inlineSuggest.enabled": false,
+  "cursor.completions.enabled": false,
+  "cursor.tabCompletion": "off",
+  "cursor.cpp.disabledLanguages": [
+    "c",
+    "cpp",
+    "cuda-cpp"
+  ],
+  "cursor.cpp.enablePartialAccepts": false
+}

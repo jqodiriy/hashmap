@@ -1,6 +1,74 @@
 {
-  // Vaqtinchalik: faqat shu loyihada AI suggestion o'chirilgan
+  // Faqat shu loyihada — ranglash ishlaydi, suggestion yo'q
+
+  // Cursor Tab ni C fayllar uchun o'chirish (ranglash saqlanadi!)
+  "cursor.cpp.disabledLanguages": [
+    "c",
+    "cpp",
+    "cuda-cpp"
+  ],
+  "cursor.cpp.enablePartialAccepts": false,
+
+  // AI (Cursor Tab, Copilot, Codeium)
   "editor.inlineSuggest.enabled": false,
   "cursor.completions.enabled": false,
-  "cursor.tabCompletion": "off"
+  "cursor.tabCompletion": "off",
+  "github.copilot.enable": {
+    "*": false
+  },
+  "codeium.enabled": false,
+
+  // Barcha autocomplete/suggestion widget
+  "editor.suggest.enabled": false,
+  "editor.quickSuggestions": {
+    "other": "off",
+    "comments": "off",
+    "strings": "off"
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.wordBasedSuggestions": "off",
+  "editor.snippetSuggestions": "none",
+  "editor.suggest.showSnippets": false,
+  "editor.tabCompletion": "off",
+  "editor.acceptSuggestionOnEnter": "off",
+  "editor.parameterHints.enabled": false,
+  "editor.hover.enabled": false,
+
+  // C fayllar uchun qo'shimcha (ranglash saqlanadi)
+  "[c]": {
+    "editor.inlineSuggest.enabled": false,
+    "editor.suggest.enabled": false,
+    "editor.quickSuggestions": {
+      "other": "off",
+      "comments": "off",
+      "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.snippetSuggestions": "none",
+    "editor.suggest.showSnippets": false
+  },
+  "[cpp]": {
+    "editor.inlineSuggest.enabled": false,
+    "editor.suggest.enabled": false,
+    "editor.quickSuggestions": {
+      "other": "off",
+      "comments": "off",
+      "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.snippetSuggestions": "none",
+    "editor.suggest.showSnippets": false
+  },
+
+  // Avtomatik qo'shiladigan qavslar va tirnoqlar
+  "editor.autoClosingBrackets": "never",
+  "editor.autoClosingQuotes": "never",
+  "editor.autoSurround": "never",
+
+  // C/C++ extension (o'rnatilgan bo'lsa)
+  "C_Cpp.autocomplete": "disabled",
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "C_Cpp.errorSquiggles": "disabled",
+  "C_Cpp.codeAnalysis.runAutomatically": false,
+  "C_Cpp.suggestSnippets": false
 }
